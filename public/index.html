@@ -1333,7 +1333,7 @@
     <button class="btn-pay" onclick="sendInquiry()" id="inq-btn" style="width:100%;">
       Send message →
     </button>
-    <p style="font-size:11px;color:var(--text-muted);text-align:center;margin-top:10px;">You can also reach me directly at <a href="mailto:mhmedia@mhcapturesmedia.com" style="color:#c9a227;text-decoration:none;">mhmedia@mhcapturesmedia.com</a></p>
+    <p style="font-size:11px;color:var(--text-muted);text-align:center;margin-top:10px;">You can also reach me directly at <a href="mailto:info@mhcapturesmedia.com" style="color:#c9a227;text-decoration:none;">info@mhcapturesmedia.com</a></p>
   </div>
 </section>
 
@@ -1369,7 +1369,7 @@
     </div>
     <div style="border:0.5px solid rgba(212,175,55,0.4);padding:1rem;margin-bottom:0.75rem;text-align:left;background:rgba(212,175,55,0.04);">
       <p style="font-size:12px;font-weight:500;color:#d4af37;margin-bottom:0.5rem;">Model Release Form Required</p>
-      <p style="font-size:12px;color:var(--text-muted);line-height:1.7;margin-bottom:0.75rem;">Please download, sign and email the release form back to <span style="color:#c9a227;">mhmedia@mhcapturesmedia.com</span> before or on the day of your session.</p>
+      <p style="font-size:12px;color:var(--text-muted);line-height:1.7;margin-bottom:0.75rem;">Please download, sign and email the release form back to <span style="color:#c9a227;">info@mhcapturesmedia.com</span> before or on the day of your session.</p>
       <a href="/MH-Captures-Model-Release.pdf" download style="display:inline-block;background:#d4af37;color:#0a0a0a;padding:8px 18px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;text-decoration:none;">Download Release Form →</a>
     </div>
     <button class="btn-primary" style="margin-top:0.5rem;width:100%;" onclick="document.getElementById('successModal').classList.remove('show')">Done</button>
@@ -1820,13 +1820,13 @@
       } else {
         const why = data && data.errors && data.errors[0] && data.errors[0].message ? ' (' + data.errors[0].message + ')' : (data && data.error ? ' (' + data.error + ')' : '');
         console.log('Inquiry error response:', data);
-        errDiv.textContent = 'Something went wrong' + why + '. Please try again or email mhmedia@mhcapturesmedia.com directly.';
+        errDiv.textContent = 'Something went wrong' + why + '. Please try again or email info@mhcapturesmedia.com directly.';
         errDiv.style.display = 'block';
       }
     })
     .catch((err) => {
       console.log('Inquiry network error:', err);
-      errDiv.textContent = 'We could not send your message. Please try again or email mhmedia@mhcapturesmedia.com directly.';
+      errDiv.textContent = 'We could not send your message. Please try again or email info@mhcapturesmedia.com directly.';
       errDiv.style.display = 'block';
     })
     .finally(() => {
